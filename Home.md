@@ -34,9 +34,6 @@ http://_yourserverip_:port_/cboard
 ### 图表设计
 ### 看板设计
 
-
-## 项目详细介绍请移步[CBoard Wiki](https://github.com/yzhang921/CBoard/wiki)
-
 ## RoadMap
 
 ## 联系我们
