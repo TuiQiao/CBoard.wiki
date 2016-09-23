@@ -9,7 +9,7 @@
 * 应用在Web容器解包之后拷贝驱动到WEB-INF\lib
 ```json
 {
-  "datasource name": SQLServer156
+  "datasource name": SQLServer156,
   "driver": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
   "jdbcurl": "jdbc:sqlserver://host:1433;databaseName=olap_paydb",
   "password": "****",
