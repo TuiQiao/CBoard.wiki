@@ -39,20 +39,4 @@ Welcome to the CBoard wiki!
 * 支持读取当今比较流行的开源多维分析产品Saiku2保存的报表、并定能选择性的制数据与图形
 * 方便扩展实现自己的DataProvider连接任何数据源
 
-# 快速开始
-1 编译打包web app war
-```java
-mvn clean package
-```
-2 部署war到tomcat容器
-```
-http://_yourserverip_:port_/cboard
-```
-### 数据源管理
-### 图表设计
-### 看板设计
-
-[RoadMap]
-* 支持更多的数据图形: 瀑布图、中国地图等
-* 性能优化
-* 改善交互体验
+# 下一篇[快速开始]
