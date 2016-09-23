@@ -1,5 +1,5 @@
 **Index**
-* [[Introduction]]
+* [[Home]]
 * [[快速开始]]
   * [[数据源管理]]
      * [[JDBC数据源]]
