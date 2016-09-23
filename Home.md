@@ -2,7 +2,7 @@ Welcome to the CBoard wiki!
 # 项目背景
 数据可视化是BI生命周期里面非常重要的一个环节，当前数据可视化的几种常见模式如下：
 >* 商业软件的几种模式
-    * **商业BI套件** 能够提供BI生命周期全套的解决方案，业界比较知名BI套件老牌的有IBM的**Cognos**、SAP的**BO**、Oracle的**BIEE**，以及新生军**Tableau**、**QlikView**等等，这些产品前端可视化都做得**非常强大**,报表设计**、Dashboard设计、Report邮件发送、OLAP分析都不在话下
+    * **商业BI套件** 能够提供BI生命周期全套的解决方案，业界比较知名BI套件老牌的有IBM的**Cognos**、SAP的**BO**、Oracle的**BIEE**，以及新生军**Tableau**、**QlikView**等等，这些产品前端可视化都做得**非常强大**,报表设计、Dashboard设计、Report邮件发送、OLAP分析都不在话下
         * 当然与之相对应的也是一笔**少则几十万多则上百万的昂贵收费**
         * 大数据/NoSQL/NewSQL产品五花八门、发展神速，想对所有数据源都提供支持也是很难做到的
     * **第三方数据分析平台** 这种方案大多通过SDK把数据发送到**三方，如友盟、百度统计、TalkingData、CNZZ、Google Analytics**等，大概一般对数据比较敏感或者公司规模略大这种形式的数据处理都不能满足需求了
