@@ -6,6 +6,6 @@
      * [[Saiku2.x数据源]]
   * [[图表设计]]
   * [[看板设计]]
-* [[自定义数据源*DataProvier*]]
+* [[自定义数据源(DataProvier)]]
   * [[原理]]
 * [[RoadMap]]
