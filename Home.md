@@ -39,4 +39,5 @@ Welcome to the CBoard wiki!
 * 支持读取当今比较流行的开源多维分析产品Saiku2保存的报表、并定能选择性的制数据与图形
 * 方便扩展实现自己的DataProvider连接任何数据源
 
-# 下一篇[快速开始]
+
+# Next>>[[快速开始]]
