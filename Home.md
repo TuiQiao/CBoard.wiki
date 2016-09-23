@@ -28,7 +28,7 @@ Welcome to the CBoard wiki!
 * 架构轻量级，核心代码简洁，整个项目没有依赖任何第三方多维分析工具
   * **CBoard**前端页面样式与布局基于[AdminLTE2](https://github.com/almasaeed2010/AdminLTE)
   * 图表插件使用[EChart](http://echarts.baidu.com/)
-  * JS采用AngularJSMVC框架
+  * JS采用MVVM AngularJS1.X框架
 * 交互、拖拽式类"OLAP"报表开发体验
 * 支持常用图表与表格
   * 柱线图/堆叠柱线图、双轴图
