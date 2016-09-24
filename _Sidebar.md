@@ -1,5 +1,7 @@
 **Index**
 * [[Home]]
+  * [[项目背景|Home#项目背景]]
+  * [[项目背景|Home#features-of-cboard]]
 * [[快速开始]]
 * [[数据源管理]]
   * [[JDBC数据源|数据源管理#jdbc]]
