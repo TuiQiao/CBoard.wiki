@@ -14,5 +14,5 @@
 * [[看板设计]]
 * [[定制DataProvider]]
   * [[基本概念|定制DataProvider#基本概念]]
-  * [[Example|定制DataProvider#Example]]
+  * [[Example|定制DataProvider#example]]
 * [[RoadMap]]
