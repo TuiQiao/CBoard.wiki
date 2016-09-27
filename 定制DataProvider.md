@@ -9,10 +9,10 @@ DataQuery | 调用getData方法获取数据，返回一个二维数据第一行�
 
 # Example
 ```java
-import com.ctrip.fi.adminboard.dataprovider.DataProvider;
-import com.ctrip.fi.adminboard.dataprovider.annotation.DatasourceParameter;
-import com.ctrip.fi.adminboard.dataprovider.annotation.ProviderName;
-import com.ctrip.fi.adminboard.dataprovider.annotation.QueryParameter;
+import com.adminboard.dataprovider.DataProvider;
+import com.adminboard.dataprovider.annotation.DatasourceParameter;
+import com.adminboard.dataprovider.annotation.ProviderName;
+import com.adminboard.dataprovider.annotation.QueryParameter;
 
 import java.util.Map;
 
