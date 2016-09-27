@@ -13,4 +13,6 @@
   * [[KPI|图表设计#kpi]]
 * [[看板设计]]
 * [[定制DataProvider]]
+  * [[基本概念|定制DataProvider#基本概念]]
+  * [[Example|定制DataProvider#Example]]
 * [[RoadMap]]
