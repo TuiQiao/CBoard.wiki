@@ -18,9 +18,9 @@ Welcome to the CBoard wiki!
     * 业内另外一种普遍的Dashboard开发办法则是全定制，产品、运维提出需求想在一张页面上展示什么样的数据、以什么样的图形展示，前端工程师做好页面，后端服务准备数据。这种开发模式开发生命周期长，页面图表**不可重复使用**，比较适合业务和需求比较固定的公司。否则不断的页面新增与变更，代价非常之大
 
 在这样的背景下CBoard的出发点为打造一款：
- 1. 不需要模型（Mondrian Schema、BO Universe）完成“多维”数据图表设计的Dashboard。
- 2. 借鉴了**Databrick Cloud Platform**和**Zeppelin**的可视化灵感，SQL或其他任何查询结构返回的二维数据表之后让用户通过简单拖拽列的组合方式进行数据透视、聚合与展示。
- 3. 不仅仅限于JDBC**开方的数据连接接口**。 目前CBoard支持**JDBC数据源**与**Saiku2.x数据源**（后称DataProvider），但是用户可以在不用更改前端界面的前提下继承*DataProvider*接口，返回二维数组即可，交互所需参数前端自动生成相应交互界面
+ 1. 及时数据交互。不需要模型（Mondrian Schema、BO Universe）的“多维”数据图表设计Dashboard。
+ 2. 拖拽维度交互。借鉴了**Databrick Cloud Platform**和**Zeppelin**的可视化灵感，SQL或其他任何查询结构返回的二维数据表之后让用户通过简单拖拽列的组合方式进行数据透视、聚合与展示。
+ 3. 不仅仅限于JDBC**开放的数据连接扩展接口**。 目前CBoard支持**JDBC数据源**与**Saiku2.x数据源**（后称DataProvider），但是用户可以在不用更改前端界面的前提下继承*DataProvider*接口，返回二维数组即可，交互所需参数前端自动生成相应交互界面
 
 
 # Features Of CBoard
