@@ -21,6 +21,6 @@
   * [[Example|定制DataProvider#example]]
 * [[开发环境搭建]]
   * [[IDEA|开发环境搭建#IDEA]]
-* [[Tunning]]
-* [[FAQ]]
+* [[性能调优]]
+* [[常见问题]]
 * [[RoadMap]]
