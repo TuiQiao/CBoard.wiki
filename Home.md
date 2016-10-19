@@ -30,6 +30,9 @@ Welcome to the CBoard wiki!
   * 图表插件使用[EChart](http://echarts.baidu.com/)
   * JS采用MVVM AngularJS1.X框架
 * 交互、拖拽式类"OLAP"报表开发体验
+* 基于数据集的报表设计，一次数据集获取生成多张图表  
+![image](https://cloud.githubusercontent.com/assets/6037522/19502570/70af928a-95e0-11e6-846e-5ae46dbb1b85.png)
+* 全局查询缓存，避免多次请求重复的数据查询
 * 支持常用图表与表格
   * 柱线图/堆叠柱线图、双轴图
   * 饼图
