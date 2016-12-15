@@ -1,5 +1,5 @@
 **Index**
-* [[Home]]
+* [[前言]]
   * [[项目背景|Home#项目背景]]
   * [[Features Of CBoard|Home#features-of-cboard]]
 * [[快速开始]]
