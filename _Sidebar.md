@@ -14,7 +14,7 @@
       * [[读取saiku数据|图表设计#读取saiku数据]]
     * [[数据过滤|图表设计#数据过滤]]
   * [[看板设计]]
-    * [[查询参数]]
+    * [[面板查询参数|看板设计#面板查询参数]]
   * [[定制DataProvider]]
     * [[基本概念|定制DataProvider#基本概念]]
     * [[Example|定制DataProvider#example]]
