@@ -1,3 +1,3 @@
-# Backgroud
+# Background
 
 # Features of CBorad
