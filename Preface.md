@@ -1,3 +1,3 @@
 # Background
 
-# Features of CBorad
+# Features of CBoard
