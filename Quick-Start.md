@@ -51,5 +51,5 @@ mvn clean package
 
 
 7 Access through web explorer, Chrome is suggested
-> site: http://yourserverip:8080
+> site: http://yourserverip:8080  
 > default login username/password: admin/root123
