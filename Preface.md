@@ -1,3 +1,52 @@
 # Background
+Data visualization is a very important phase of Business Intelligence life cycle. Nowadays there are several kinds of 
 
-# Features of CBoard
+Common data visualization solutions as follows:
+## Commercial Softwares
+- Commercial BI suite can provide a full range of solutions in BI life cycle. The well-known suites such as Congons of IBM, BO of SAP, BIEE of Oracle, and newcomer Tableau, QlikView and so on. These products usually have powerful and complicate front-end user interface and beautiful data visualization feature, also report design, dashboard design, report email, on-line analytical processing (OLAP) analysis are all in box.
+Of course expensive prices come with good service. Not surprisingly about hundreds of thousands of millions of cost per year.
+Big data/NoSQL/NewSQL products are multifarious and evolve rapidly. Even for these expensive BI suites, it’s hard to provide support for all data sources.
+- The third party data analysis platform. Take Google Analytics as example. User should send data to google by call the SDK provided by GA. After that user can login Google Analytics web site do some regular data analysis. For this solution, if your data is sensitive or your company has extract individually requirement, you can skip to check next one.
+- There are also some good venture company aimed to packaged BI software and services, this solution is suitable for company or organization that has no research and development ability and don't want to spend too much energy on the software.
+
+## Several patterns of open source software
+- Chart Library: excellent open source visualization development kit, provided in the form of JS Library, such as: ECharts of baidu, HighChart, D3, ChartJS and so on. Powerful to create single chart, however, data analysts can not leverage them.
+- Simple Web Reproter: Simple Web data query and data visualization, such as Art. Data format of the SQL query have strict requirements and query can’t be reused, graphics are very simple and crude.
+Reporting Tool appendix: 12 the best open source Reporting tools, interested friends can go to their experience.
+- In scope of open source OLAP software, based on Mondrian, Saiku and Pivot4J are the most successfully apps, both open source platform for OLAP analysis the biggest advantage is self-service analysis, users to explore complex data sources, using a familiar drag and drop interface and easy to understand business terminology, all within a browser. From 2013, we begin to research Saiku2 in our work. Now Saiku has evolve to version 3.x New features are only in their enterprise edition. It’s no compliant about their commercial strategy. Also we should thank for their community edition work. For take advantage of multidimensional analysis, version 2.6 is enough.
+- The Open Source BI Suit: Pentaho and Spago BI are the most well-known and powerful, but the system architecture is very heavy, the component is complex, difficult to secondary development and maintenance.
+
+## About Dashboard
+We have do a lot market research and dig, Free Dashboard designer, such as DashBuilder, RazorFlow, both in terms of visual control is not good enough, razorflow Dashboard design also need developers intervention. Caravel this a python based dashboard product, in my personal view JVM language development product are more compatible and the adaptability is better.
+Another common industry Dashboard development approach is a full customization, product, operation and maintenance. User needs to be specialize on a document about the layout and what kind of data to what kind of graphical display, then front-end engineers to design the page and user interactive, back-end developer service data interface. With no doubt the development life cycle is long, chart, data model and query hard to be reused. This solution is more suitable for cooperations business and analysis requirements are fixed. Otherwise once requirement is changed or added, the cost is very large.
+
+## About CBoard 
+In this context, CBoard's starting point is to create a:
+- Timely data interaction. You do not need a "multidimensional" data diagram of the model (Mondrian Schema, BO Universe) to design the Dashboard, and do the "Type SQL, Get Chart" like the AD of some product declares.
+- Drag and drop dimensions interact. Drawing on the Databrick Cloud Platform and Zeppelin's visual inspiration, SQL or any other query structure returns a 2D datasheet that allows users to explore complex data sources, using a familiar drag and drop interface and easy to understand business terminology, all within a browser.
+- Not only JDBC data connection interface. At present, CBoard supports JDBC data source and Saiku2.x data source (later known as DataProvider), but users can extends the DataProvider class without changing the front-end interface, return to a two-dimensional array, the corresponding front-end UI can be automatically generate based on the attributes of your DataProvider. 
+
+# Features of Cboard 
+- Simple and beautiful interface and layout
+- Lightweight architecture and concise source code, the entire project does not rely on any third-party multi-dimensional analysis tools
+  - Front page style and layout of CBoard is based on AdminLTE2
+  - The chart plugin uses ECharts
+  - Javascript uses MVVM AngularJS 1.X framework
+  - Interactive, drag-and-drop OLAP classisc report development experience
+- One dataset, multiple report widgets. Maximize reuse query resoult. But, the first and foremost survival rule in CBoard is make the dataset used in CBoard small using aggregate. Don't worry the source data can be very big. You don't need so many dimension in one chart
+- Supports OLAP slice filter operation
+- Supports sort multiple columns/rows at the sametime
+- Global query cache, to avoid repeated query requests for data
+- Support common charts and cross tables
+  - Columnar/Stacked vertical and horizontal bar and line mixed chart with dual axis view
+  - Pie chart
+  - Radar Chart
+  - Sanky Chart
+  - Funnel Chart
+  - KPI Widget
+  - Cross-tabulation
+  - Other graphs is coming soon
+- JDBC data connection
+- Support to connect one of the most popular open source multi-dimensional analysis of products Saiku2, and will be able to selectively create data and graphics
+- Cube level data refresh / realtime chart for quick query
+- Easy to implement your own DataProvider to connect any data source. Even for expensive commercial BI suite, it's not possible to connect all the NOSQL and NewSQL data source in the era of big data. Due to the schema of NOSQL are various, such as hash tables, arrays, trees, maps, etc., different people using the same NoSQL products designed Schema may vary widely. The user who most familiar with their storage schema are the user themselves. And it's easy to find a Java programmers to code a Class to connect their own data source. So we leave this part of work to the end user with an easy extended data connection framework in CBoard
