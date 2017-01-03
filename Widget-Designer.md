@@ -1,5 +1,7 @@
 *Configuration->Widget->new*
-# Load Data 
+# Load Data  
+## Load Data from query or DataSet 
+![case 0-switchdataload](https://cloud.githubusercontent.com/assets/6037522/21477518/9a874210-cb7d-11e6-9b7e-11721aac322c.gif) 
 ## Use **Exist Cube**
 Reuse predefined calculated measures   
 
