@@ -41,7 +41,7 @@
       * [[Use Saiku Reporter|Widget Designer#use-saiku-reporter]]
     * [[Slice Dice and Filter|Widget Designer#slice-dice-and-filter]]
   * [[Board Designer]]
-    * [[add-board-parameter]]
+    * [[Add Board Parameter|Board Designer#add-board-parameter]]
   * [[Customize DataProvider]]
     * [[Basic Concept|Customize DataProvider#Basic Concept]]
     * [[Example|Customize DataProvider#example]]
