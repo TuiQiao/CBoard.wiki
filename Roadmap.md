@@ -1,0 +1,2 @@
+All tasks are listed in [Issue Page](https://github.com/yzhang921/CBoard/issues) group by milestone.  
+Also you can get our development status from [Project Page](https://github.com/yzhang921/CBoard/projects)
