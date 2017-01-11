@@ -10,6 +10,7 @@
 - **[Important]** Switch chart type smoothly [[#42](https://github.com/yzhang921/CBoard/issues/42)]
 - **[Important]** Support interact with Dashboard using Parameter  [[#14](https://github.com/yzhang921/CBoard/issues/14)]
 - Improve aggregation performance of data service
+- Support number foramt in table widget
 - Add use cache option when widget design 
 - Replace uib-accordion with ngJstree:
 	- Support multiple level category
