@@ -21,5 +21,6 @@
   * [[Tunning]]
   * [[Configuration]]
   * [[FAQ]]
+  * [[Release-Note]]
   * [[Roadmap]]
   * [[How to be a Contributor]]
