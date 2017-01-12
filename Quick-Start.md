@@ -1,6 +1,6 @@
 # Build Project
-Before start, make sure you have setup below environment:  
-- JDK version above 1.7
+Before the start, make sure you have setup environment:  
+- JDK version above 1.8
 - MySQL
 - Maven
 - Tomcat
